@@ -4,9 +4,7 @@ A personal portfolio website with a bold neubrutalist design, built with **TanSt
 
 ## Live URL
 
-🌐 **[View the live site](https://your-portfolio-url.example.com)**
-
-> Replace the link above with your deployed site URL (e.g. your Cloudflare Pages / Vercel domain).
+🌐 **[View the live site](https://portfolio.iamsunildev.workers.dev/)**
 
 ## Tech Stack
 
@@ -30,16 +28,16 @@ The app runs at [http://localhost:3000](http://localhost:3000).
 
 ## Available Scripts
 
-| Script                    | Description                                        |
-| ------------------------- | -------------------------------------------------- |
-| `npm run dev`             | Start the dev server on port 3000                  |
-| `npm run build`           | Build the application for production               |
-| `npm run preview`         | Preview the production build locally               |
-| `npm run test`            | Run the test suite with Vitest                     |
-| `npm run lint`            | Lint the codebase with ESLint                      |
-| `npm run format`          | Format with Prettier and auto-fix ESLint issues    |
-| `npm run check`           | Check formatting with Prettier                     |
-| `npm run generate-routes` | Regenerate the TanStack Router route tree          |
+| Script                    | Description                                     |
+| ------------------------- | ----------------------------------------------- |
+| `npm run dev`             | Start the dev server on port 3000               |
+| `npm run build`           | Build the application for production            |
+| `npm run preview`         | Preview the production build locally            |
+| `npm run test`            | Run the test suite with Vitest                  |
+| `npm run lint`            | Lint the codebase with ESLint                   |
+| `npm run format`          | Format with Prettier and auto-fix ESLint issues |
+| `npm run check`           | Check formatting with Prettier                  |
+| `npm run generate-routes` | Regenerate the TanStack Router route tree       |
 
 ## Customizing Your Content
 
