@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import 'tailwindcss';
+
+@import 'tw-animate-css';
+
+@theme {
+  /* Warm coral & blue neubrutalist palette */
+  --color-bg: #fff4ec;
+  --color-ink: #111111;
+  --color-paper: #ffffff;
+  --color-coral: #ff5d5d;
+  --color-blue: #2563eb;
+  --color-gold: #ffc700;
+
+  /* Typography */
+  --font-display: 'Archivo Black', system-ui, sans-serif;
+  --font-sans: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
+
+  /* Hard offset shadows — the neubrutalist signature */
+  --shadow-brutal-sm: 2px 2px 0 0 #111111;
+  --shadow-brutal: 4px 4px 0 0 #111111;
+  --shadow-brutal-lg: 6px 6px 0 0 #111111;
+  --shadow-brutal-xl: 8px 8px 0 0 #111111;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-bg text-ink font-sans;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::selection {
+    @apply bg-gold text-ink;
+  }
+}
