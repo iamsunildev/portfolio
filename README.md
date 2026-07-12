@@ -1,4 +1,4 @@
-# Portfolio — Sunil J
+# Sunil's Portfolio
 
 A personal portfolio website with a bold neubrutalist design, built with **TanStack Start**, **React 19**, **TypeScript**, and **Tailwind CSS v4**. All content (bio, skills, experience, projects, achievements, and education) is driven from a single data file, making it easy to keep up to date.
 
