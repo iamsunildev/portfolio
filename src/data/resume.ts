@@ -21,6 +21,7 @@ export interface SkillGroup {
 
 export interface ExperienceItem {
   company: string
+  url: string
   role: string
   period: string
   highlights: Array<string>
@@ -41,6 +42,7 @@ export interface Achievement {
 
 export interface EducationItem {
   institution: string
+  url: string
   degree: string
   period: string
   location: string
@@ -84,7 +86,7 @@ export const resume: Resume = {
   ],
   stats: [
     { value: '4+', label: 'Years of Experience' },
-    { value: '30K+', label: 'Users/Run Pipeline' },
+    { value: '30%', label: 'Cloud Cost Savings' },
     { value: '50%', label: 'Faster CI/CD Builds' },
     { value: '1000+', label: 'LeetCode Problems' },
   ],
@@ -154,6 +156,7 @@ export const resume: Resume = {
   experience: [
     {
       company: 'Whizlabs',
+      url: 'https://www.whizlabs.com',
       role: 'Senior Software Engineer',
       period: 'Mar 2025 – Present',
       highlights: [
@@ -167,6 +170,7 @@ export const resume: Resume = {
     },
     {
       company: 'Iamneo.ai',
+      url: 'https://iamneo.ai',
       role: 'Software Engineer',
       period: 'Jun 2022 – Mar 2025',
       highlights: [
@@ -228,12 +232,14 @@ export const resume: Resume = {
   education: [
     {
       institution: 'SRM University',
+      url: 'https://www.srmist.edu.in',
       degree: 'MCA (Computer Application)',
       period: 'Jun 2023 – May 2025',
       location: 'Tamil Nadu, India',
     },
     {
       institution: 'VLB College of Arts and Science',
+      url: 'https://www.vlbjcas.ac.in',
       degree: 'BSc (Computer Technology)',
       period: 'Jul 2019 – May 2022',
       location: 'Tamil Nadu, India',

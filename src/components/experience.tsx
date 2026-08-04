@@ -1,3 +1,4 @@
+import { ArrowUpRight } from 'lucide-react'
 import { Badge } from '#/components/ui/badge'
 import { Card } from '#/components/ui/card'
 import SectionHeading from '#/components/section-heading'
@@ -13,9 +14,18 @@ function Experience() {
             <Card key={job.company} className="border-l-8">
               <div className="flex flex-wrap items-start justify-between gap-3">
                 <div>
-                  <h3 className="font-display text-2xl uppercase">
-                    {job.company}
-                  </h3>
+                  <a
+                    href={job.url}
+                    target="_blank"
+                    rel="noreferrer"
+                    title={`Visit ${job.company}`}
+                    className="group inline-flex items-center gap-1.5"
+                  >
+                    <h3 className="font-display text-2xl uppercase underline decoration-transparent decoration-4 underline-offset-4 transition-colors group-hover:decoration-coral">
+                      {job.company}
+                    </h3>
+                    <ArrowUpRight className="size-6 text-coral transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                  </a>
                   <p className="mt-1 text-lg font-bold">{job.role}</p>
                 </div>
                 <Badge color="blue">{job.period}</Badge>

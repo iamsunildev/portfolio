@@ -1,4 +1,4 @@
-import { GraduationCap, MapPin } from 'lucide-react'
+import { ArrowUpRight, GraduationCap, MapPin } from 'lucide-react'
 import { Badge } from '#/components/ui/badge'
 import { Card } from '#/components/ui/card'
 import SectionHeading from '#/components/section-heading'
@@ -18,9 +18,18 @@ function Education() {
                 </span>
                 <Badge color="gold">{item.period}</Badge>
               </div>
-              <h3 className="mt-4 font-display text-lg uppercase">
-                {item.institution}
-              </h3>
+              <a
+                href={item.url}
+                target="_blank"
+                rel="noreferrer"
+                title={`Visit ${item.institution}`}
+                className="group mt-4 inline-flex items-center gap-1.5"
+              >
+                <h3 className="font-display text-lg uppercase underline decoration-transparent decoration-3 underline-offset-4 transition-colors group-hover:decoration-coral">
+                  {item.institution}
+                </h3>
+                <ArrowUpRight className="size-5 shrink-0 text-coral transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+              </a>
               <p className="mt-1 font-bold">{item.degree}</p>
               <p className="mt-2 inline-flex items-center gap-1.5 text-sm font-medium">
                 <MapPin className="size-4" />
