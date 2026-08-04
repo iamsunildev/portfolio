@@ -73,7 +73,7 @@ export const resume: Resume = {
   subTitle: 'Full-Stack Engineer',
   photoUrl: '/me.jpeg',
   summary:
-    'Senior Software Engineer with 4+ years of experience in event-driven systems and cloud-native architectures (AWS/GCP). Built high-throughput pipelines processing 30K+ users/run and reduced CI/CD build times by 50%. Skilled in scaling distributed systems, optimizing cloud costs, and delivering enterprise SaaS features end-to-end.',
+    'Senior Software Engineer with 4+ years of experience building scalable cloud-native applications, distributed systems, and enterprise SaaS products across AWS and GCP. I focus on reliable platform engineering, cost optimization, and delivering high-impact features end-to-end.',
   email: 'iam.sunil.code@gmail.com',
   phone: '+91 9025608051',
   resumeUrl: '/resume.pdf',
@@ -158,7 +158,7 @@ export const resume: Resume = {
       company: 'Whizlabs',
       url: 'https://www.whizlabs.com',
       role: 'Senior Software Engineer',
-      period: 'Mar 2025 – Present',
+      period: 'Mar 2025 - Present',
       highlights: [
         'Led frontend modernization of a production React/TypeScript monolith — migrated from CRA to Vite and integrated React Compiler, improving build times, page load, and long-term maintainability.',
         'Implemented LTI 1.3 integrations to onboard 5+ enterprise LMS partners, reducing per-client integration time from days to minutes and unblocking a key revenue channel.',
@@ -172,7 +172,7 @@ export const resume: Resume = {
       company: 'Iamneo.ai',
       url: 'https://iamneo.ai',
       role: 'Software Engineer',
-      period: 'Jun 2022 – Mar 2025',
+      period: 'Jun 2022 - Mar 2025',
       highlights: [
         'Led the end-to-end development of the PAT Workflow application from initial scoping through production rollout, owning architecture, API design, and frontend delivery.',
         'Migrated workloads from VM instance groups to Kubernetes (GKE), introducing horizontal pod autoscaling and resource limits that reduced infrastructure spend by ~30% while improving traffic-spike resilience.',
@@ -234,14 +234,14 @@ export const resume: Resume = {
       institution: 'SRM University',
       url: 'https://www.srmist.edu.in',
       degree: 'MCA (Computer Application)',
-      period: 'Jun 2023 – May 2025',
+      period: 'Jun 2023 - May 2025',
       location: 'Tamil Nadu, India',
     },
     {
       institution: 'VLB College of Arts and Science',
       url: 'https://www.vlbjcas.ac.in',
       degree: 'BSc (Computer Technology)',
-      period: 'Jul 2019 – May 2022',
+      period: 'Jul 2019 - May 2022',
       location: 'Tamil Nadu, India',
     },
   ],
